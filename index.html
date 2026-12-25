@@ -236,6 +236,74 @@ select{width:100%;appearance:none;background:var(--ink-2) url("data:image/svg+xm
   .bar{display:none}
   .foot{padding-bottom:40px}
 }
+/* ---------- calm pass: softer palette, quieter type, less motion ---------- */
+:root{
+  --ink:#211E1B; --ink-2:#282420; --coal:#2E2A26;
+  --sand:#E8E0D2; --sand-2:#DED4C2;
+  --brick:#A2604A; --brick-2:#8B5040; --brass:#B29A73;
+  --text:#E3DDD2; --muted:#9B9187;
+  --line:rgba(227,221,210,.13); --line-dark:rgba(33,30,27,.13);
+}
+body{font-size:16px;line-height:1.85}
+h1,h2,h3,h4{word-spacing:.04em;line-height:1.5}
+.brand-txt,.item-name,.tab,.facts b,.sig-txt h3,.item-price{word-spacing:.04em}
+.head{transition:none}
+.head.solid{background:rgba(33,30,27,.96)}
+.head-tel{border-radius:4px;color:var(--muted)}
+.head-tel svg{color:var(--muted)}
+.hero{min-height:80svh}
+.hero::after{background:linear-gradient(180deg,rgba(33,30,27,.7) 0%,rgba(33,30,27,.6) 34%,rgba(33,30,27,.82) 70%,rgba(33,30,27,.96) 100%)}
+.hero-img{filter:saturate(.85) brightness(.94)}
+.hero-kicker{color:var(--muted);font-size:12px}
+.hero-kicker::before{background:var(--muted);opacity:.5;width:24px}
+.hero h1{font-size:clamp(25px,6.6vw,40px);line-height:1.5;margin-bottom:16px}
+.hero h1 em{color:#C9B594}
+.hero-sub{color:rgba(227,221,210,.8);font-size:clamp(14.5px,3.8vw,16.5px)}
+.btn{border-radius:2px;font-weight:400;transition:none;padding:13px 20px}
+.btn-wa{background:#3C6B53;color:#fff}
+.btn-wa:hover{background:#345B47}
+.btn-brick{background:var(--brick)}
+.btn-brick:hover{background:var(--brick-2)}
+.btn-line{border-color:rgba(227,221,210,.34)}
+.btn-line:hover{border-color:var(--brass);color:var(--text)}
+.status{font-size:13px;color:rgba(227,221,210,.75)}
+.status .dot{box-shadow:none;background:#7FA98C}
+.status.closed .dot{background:#B57F72}
+.sec{padding:66px 0}
+.sec-head{margin-bottom:30px;align-items:baseline}
+.sec-head h2{font-size:clamp(21px,5.2vw,28px)}
+.sec-note{color:var(--muted);font-size:13.5px}
+.intro p{color:rgba(227,221,210,.78);font-size:15.5px}
+.facts div{padding:14px 12px}
+.facts b{font-size:17px;color:var(--brass);font-weight:400}
+.facts span{font-size:12px;color:var(--muted)}
+.sec-num{color:var(--muted);font-size:11.5px}
+.tab{padding:12px 6px;font-size:13.5px;color:#6E6153;transition:none}
+.tab[aria-selected="true"]{border-bottom-color:var(--brick);font-weight:700;color:#221F1C}
+.item{padding:12px 0;border-bottom:1px solid rgba(33,30,27,.12)}
+.item-name{font-size:16px;word-spacing:.02em}
+.item-desc{color:#6E6153}
+.dots{background-image:radial-gradient(circle,rgba(33,30,27,.28) 1px,transparent 1.1px)}
+.item-price{font-size:15.5px}
+.menu-foot a{color:var(--brick);border-bottom-color:rgba(162,96,74,.3)}
+.sig-card img{transition:none;filter:saturate(.9)}
+.gal img{filter:saturate(.9)}
+.sig-card:hover img{transform:none}
+.sig-txt h3{font-size:17px}
+.sig-txt b{color:var(--brass);font-size:14px}
+.gal img{transition:none}
+.gal button:hover img{opacity:1}
+.gal-hint{font-size:12px}
+.book-copy h2{font-size:clamp(21px,5.2vw,27px)}
+.book-copy p{color:var(--muted);font-size:14px}
+.chip{border-radius:2px;font-size:13.5px;padding:8px 14px}
+.chip[aria-pressed="true"]{background:var(--brick);border-color:var(--brick)}
+.hrow.today{background:rgba(162,96,74,.08);border-inline-start:1px solid var(--brick)}
+.map-card iframe{filter:grayscale(.35) contrast(.95) brightness(.95)}
+.map-info a{color:var(--brass);border-bottom-color:rgba(178,154,115,.35)}
+.bar a.wa{background:#3C6B53}
+.foot-legal{color:#8A8177}
+.rv{opacity:1;transform:none;transition:none}
 </style>
 </head>
 <body>
@@ -254,7 +322,7 @@ select{width:100%;appearance:none;background:var(--ink-2) url("data:image/svg+xm
       <a href="#book">حجز</a>
       <a href="#visit">مكانا</a>
     </nav>
-    <a class="head-tel" href="tel:+201000000000">
+    <a class="head-tel" href="tel:+201000000000" dir="ltr">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 5.5 5.5L16 12l4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4 6.2 2 2 0 0 1 6 4z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
       010 0000 0000
     </a>
@@ -264,7 +332,6 @@ select{width:100%;appearance:none;background:var(--ink-2) url("data:image/svg+xm
 <main id="main">
   <section class="hero" aria-label="مشويات دخان">
     <img class="hero-img" src="img-hero.webp" alt="طبق مشويات مشوية على الفحم مع بطاطس مشوية وفلفل" width="1200" height="1501" fetchpriority="high">
-    <div class="stamp" aria-hidden="true">على الفحم<span>كل يوم</span></div>
     <div class="hero-in">
       <div class="hero-kicker">الزقازيق — شارع سعد زغلول</div>
       <h1>مشويات بتتحط على <em>الفحم</em>، وطواجن بتاخد وقتها</h1>
@@ -280,14 +347,11 @@ select{width:100%;appearance:none;background:var(--ink-2) url("data:image/svg+xm
     </div>
   </section>
 
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker-in" id="ticker"></div>
-  </div>
 
   <section class="sec intro" id="about">
     <div class="wrap intro-in">
       <div class="rv">
-        <div class="sec-head"><span class="sec-num">01</span><h2>مطبخ بلدي، على نار هادية</h2><span class="rule"></span></div>
+        <div class="sec-head"><h2>مطبخ بلدي، على نار هادية</h2></div>
         <p>دخان بدأ من حاجة واحدة: إن أهل الزقازيق يلاقوا مكان ياكلوا فيه مشويات على أصولها من غير ما يدفعوا أسعار الفنادق. بنشتري اللحمة كل يوم الصبح، وبنتبّل ونحط على الفحم على طول، والطواجن بتدخل الفرن وتاخد وقتها.</p>
         <p>عندنا قاعة عيلة، وترابيزات برا للقعدة، والدليفري بيغطي وسط البلد والمناطق اللي حواليها. لو جاي بمناسبة أو عايز تطلب كمية، كلمنا قبلها بيوم.</p>
       </div>
@@ -302,7 +366,7 @@ select{width:100%;appearance:none;background:var(--ink-2) url("data:image/svg+xm
 
   <section class="sec menu" id="menu">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">02</span><h2>المنيو</h2><span class="rule"></span></div>
+      <div class="sec-head"><h2>المنيو</h2></div>
       <p class="sec-note">الأسعار بالجنيه المصري وشاملة الضريبة. الربع كيلو يكفي شخص، والنص لشخصين.</p>
     </div>
     <div class="wrap">
@@ -378,7 +442,7 @@ select{width:100%;appearance:none;background:var(--ink-2) url("data:image/svg+xm
   </section>
 
   <section aria-label="الأكثر طلبًا">
-    <div class="wrap"><div class="sec-head"><span class="sec-num">03</span><h2>اللي الناس بترجع عشانه</h2><span class="rule"></span></div></div>
+    <div class="wrap"><div class="sec-head"><h2>اللي الناس بترجع عشانه</h2></div></div>
     <div class="sig">
       <a class="sig-card" href="#menu">
         <img src="img-mix.webp" alt="مشكل مشويات على ورق زبدة مع كبدة وفراخ وريش" loading="lazy" width="820" height="1230">
@@ -397,7 +461,7 @@ select{width:100%;appearance:none;background:var(--ink-2) url("data:image/svg+xm
 
   <section class="sec" id="gallery">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">04</span><h2>من جوه دخان</h2><span class="rule"></span></div>
+      <div class="sec-head"><h2>من جوه دخان</h2></div>
     </div>
     <div class="gal-wrap">
       <div class="gal" id="gal">
@@ -415,7 +479,7 @@ select{width:100%;appearance:none;background:var(--ink-2) url("data:image/svg+xm
   <section class="sec book" id="book">
     <div class="wrap book-in">
       <div class="book-copy rv">
-        <div class="sec-head"><span class="sec-num">05</span><h2>احجز ترابيزتك</h2></div>
+        <div class="sec-head"><h2>احجز ترابيزتك</h2></div>
         <p>اختار عدد الأفراد واليوم والساعة، وهنبعتلك رسالة واتساب جاهزة فيها كل التفاصيل. بنأكد الحجز في دقايق. للمناسبات والكميات، كلمنا قبلها بيوم.</p>
       </div>
       <form class="form rv" id="book-form" aria-label="حجز ترابيزة">
@@ -463,7 +527,7 @@ select{width:100%;appearance:none;background:var(--ink-2) url("data:image/svg+xm
   <section class="sec" id="visit">
     <div class="wrap two">
       <div>
-        <div class="sec-head"><span class="sec-num">06</span><h2>المواعيد</h2><span class="rule"></span></div>
+        <div class="sec-head"><h2>المواعيد</h2></div>
         <div class="hours" id="hours">
           <div class="hrow" data-d="6"><b>السبت</b><span>12:30 الضهر – 1 بعد نص الليل</span></div>
           <div class="hrow" data-d="0"><b>الأحد</b><span>12:30 الضهر – 1 بعد نص الليل</span></div>
@@ -476,7 +540,7 @@ select{width:100%;appearance:none;background:var(--ink-2) url("data:image/svg+xm
         <p class="hours-note">المطبخ بيقفل قبل المطعم بساعة، وآخر أوردر دليفري 12 بالليل.</p>
       </div>
       <div>
-        <div class="sec-head"><span class="sec-num">07</span><h2>مكاننا</h2><span class="rule"></span></div>
+        <div class="sec-head"><h2>مكاننا</h2></div>
         <div class="map-card">
           <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=31.4975,30.5845,31.5095,30.5945&amp;layer=mapnik&amp;marker=30.5895,31.5035" title="خريطة مكان مشويات دخان في الزقازيق" referrerpolicy="no-referrer-when-downgrade"></iframe>
           <div class="map-info">
